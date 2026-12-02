@@ -178,6 +178,8 @@ Does the Skill have effective NEVER lists?
 
 Claude hasn't stepped on these landmines. It doesn't know Inter font is overused, doesn't know purple gradients are the signature of AI-generated content. Good Skills must explicitly state these "absolute don'ts."
 
+Strongest NEVER items pair a non-obvious trap with what to do; "don't X" with an obvious positive form belongs in positive-target phrasing (creator's `skill-writing-guide.md`), earning no D3 points.
+
 | Score | Criteria |
 |-------|----------|
 | 0-3 | No anti-patterns mentioned |
