@@ -106,3 +106,15 @@ Output: feat(auth): implement JWT-based authentication
 Explain to the model why things matter instead of heavy-handed MUSTs. Keep the skill general, not narrowed to specific examples. Draft first, then revisit with fresh eyes and improve.
 
 For writing lean from the start — token economy, bloat self-review, thin-orchestrator design — read `references/writing-lean.md`.
+
+To replace a long explanation with the name of a concept the model already knows, use the Leading-Word Substitution move in `skill-dev-toolkit:skill-refactor` (refactor-moves-catalog), including its rule that the substitution is verified on the weakest model tier that will run the skill.
+
+Description (frontmatter) rules live in `references/description-design.md`.
+
+### Positive-target phrasing
+
+State the behaviour you want, not the one you forbid: naming the forbidden move can prime it, and "don't X" phrasing is what `skill-dev-toolkit:skill-refactor`'s ablation taxonomy flags as negative instructions after the fact. Keep a NEVER list only for traps the model would not otherwise know about, and pair each item with what to do instead. This matches skill-judge's anti-pattern dimension (D3), which rewards expert-only NEVER items, not generic prohibitions.
+
+### Completion criteria
+
+Every workflow states when the task is done. A vague criterion ("until it looks good") lets the model stop too early and claim completion it has not earned. An over-demanding one ("check every file, run every variant") sends it on legwork the task does not need. Write a checkable end state proportionate to the task — a file exists with named sections, a command exits 0, each acceptance item is ticked against the artifact — so both the model and a reviewer can tell done from not done.

@@ -80,7 +80,7 @@ Before writing any file, decide the target skill's file layout. Progressive disc
 1. **List the content blocks** gathered from the interview: workflow steps, domain knowledge, examples, schemas, scripts, agent prompts.
 2. **Assign each block a home**:
    - **SKILL.md body** — the core workflow the agent must follow on every invocation
-   - `references/` — detail loaded only when needed (protocols, schemas, design patterns); one file per concern, each with a stated load trigger ("read when X")
+   - `references/` — detail loaded only when needed (protocols, schemas, design patterns); one file per concern, each with a stated load trigger ("read when X"). Put a block here when only some execution paths need it; content every run needs stays in the body
    - `scripts/` — deterministic or repetitive code the skill runs
    - `assets/` — templates and static files
    - `agents/` — subagent instruction files
