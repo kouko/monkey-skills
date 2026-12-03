@@ -11,7 +11,7 @@ each line and what came back: `docs/loom/2026-12-02-skill-writing-phrasing-compl
 | 2 | The writing guide contains a section on completion criteria that names both failure modes: a vague criterion makes the model stop too early; an over-demanding one makes it do unneeded work. | works | 新增「完成條件」一節，兩種失敗（太模糊會提早收工、太嚴苛會做多餘的事）都有點名並附例子。 | — |
 | 3 | The writing guide points to skill-refactor's leading-word substitution (including its weakest-model-tier guard) and to description-design.md for description rules, without restating either. | works | 兩處都只是一行指向，指過去的內容確實存在（含「要在最弱模型上驗證」的規定），沒有重抄。 | — |
 | 4 | The Plan Structure step states that content belongs in a reference file when only some execution paths need it. | works | 規劃檔案結構那一步已寫明：只有部分流程用得到的內容放參考檔，每次都要的留在主檔。 | — |
-| 5 | skill-judge's anti-pattern dimension states how its NEVER-list scoring relates to the positive-target rule, and a skill-consistency-check run over the creator writing guide plus skill-judge reports no contradiction on negative phrasing. | partly | 評分工具已補上一句說明兩者關係；但矛盾檢查工具本身規定必須另開獨立 agent 跑，這次被指示不得另開，所以沒有正式跑。我人工逐條讀過，沒找到直接矛盾，只有兩處小落差（見下方「不確定」）。 | — |
+| 5 | skill-judge's anti-pattern dimension states how its NEVER-list scoring relates to the positive-target rule, and a skill-consistency-check run over the creator writing guide plus skill-judge reports no contradiction on negative phrasing. | works | 評分工具已補上一句說明兩者關係。矛盾檢查已照工具規定、用兩個獨立 agent 正式跑過（檢查的三份檔案與目前版本逐位元相同）：沒有找到任何矛盾。這個工具只供參考、不當放行關卡，而且這次執行它的模型沒有記下是哪一個，準確度未經驗證；它也抓不到「只在特定情況才衝突」的那種矛盾。結果與我先前人工通讀一致，下方「不確定」的兩處小落差仍在，它們是評分細節不一致，不是矛盾。 | 重測（原為 partly；之後沒有功能改動） |
 | 6 | description-design.md is unchanged, the existing skill-dev-toolkit test suite passes, and the plugin version is bumped. | works | 描述規則檔與改動前逐位元相同；這個 plugin 自己的 231 個測試全過；兩份 manifest 都升到 0.5.3。整個 repo 的完整測試由自動測試套件負責，它在變更被接受前執行，失敗就擋下。 | — |
 
 ## 對你既有的資料做了什麼
@@ -20,7 +20,7 @@ each line and what came back: `docs/loom/2026-12-02-skill-writing-phrasing-compl
 
 ## 我替你決定的事
 
-- **矛盾檢查沒照工具規定的方式跑** — 該工具要求另開獨立 agent，而這次派工明確禁止再開 agent，我選擇人工通讀代替，並把第 5 條判為 partly 而非 works。要補正式結果，只需在主對話裡照該工具流程跑一次（約幾分鐘）。
+- **矛盾檢查的正式結果由主對話補跑** — 第一次測試時被禁止另開 agent，只能人工通讀，第 5 條先判為 partly。之後主對話照工具流程用兩個獨立 agent 補跑；我核對了它檢查的檔案與目前版本相同、讀過結果，再把第 5 條改判為 works。工具只供參考，所以我同時保留了人工通讀發現的兩處小落差。
 
 ## 你叫我跳過的步驟
 
