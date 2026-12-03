@@ -25,9 +25,9 @@ Wave 1 — creator guidance, then judge reconciliation with release metadata.
 Wave 2 — graduate the adversarial probe that caught the NEVER-item WHY gap.
 
 **W2-01 Graduate positive-target WHY probe into the skill-dev-toolkit suite**  after: W1-02  acceptance: 1, 5
-- Files: skill-dev-toolkit/tests/test_creator_judge_d3_alignment.py, docs/loom/2026-12-02-skill-writing-phrasing-completion/evidence/probes/test_positive_target_never_why.py
+- Files: scripts/test_creator_judge_d3_alignment.py, skill-dev-toolkit/tests/test_creator_judge_d3_alignment.py, docs/loom/2026-12-02-skill-writing-phrasing-completion/evidence/probes/test_positive_target_never_why.py
 - Test: A1 positive: guide-never-items-ask-why; negative: negated-why-rejected-selftest. A5 positive: judge-d3-top-band-with-why; boundary: affirmative-why-accepted-selftest.
-- Risk: agent-decided — move the probe unchanged except its repo-root path depth; it caught a defect, so closing-review requires graduation before finalize-review.
+- Risk: agent-decided — move the probe unchanged except its repo-root path depth; it caught a defect, so closing-review requires graduation before finalize-review; lands in scripts/ because the package suite (`python3 -m pytest scripts/ -q`) must collect it.
 
 ## Simplicity check
 - fold release-metadata task into W1-02 (reviewer nit) — taken
