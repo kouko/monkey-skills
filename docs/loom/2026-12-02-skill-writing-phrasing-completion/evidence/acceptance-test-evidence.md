@@ -1,6 +1,14 @@
 # skill-creator-advance: positive-target phrasing and completion criteria — acceptance test evidence
 
-Tried on 2026-12-03, in a clean copy of the project at f28255542.
+Tried on 2026-12-03, in a clean copy of the project at f620c83438b286fc206f3d61c9c4154201befb15.
+
+Re-run after fix (f28255542..f620c83438b286fc206f3d61c9c4154201befb15): fresh `git worktree add --detach <scratchpad>/wt HEAD`, HEAD verified `f620c83438b286fc206f3d61c9c4154201befb15`; worktree removed afterwards. `git diff --name-only f28255542 HEAD` outside this change's docs folder lists only `scripts/test_creator_judge_d3_alignment.py`; `git diff --stat f28255542 HEAD -- skill-dev-toolkit/skills` is empty, so all skill prose is byte-identical and lines 1-5 carry over. Line 6 re-tested in full (setup check: tree loads, tests import cleanly):
+- `python3 -m pytest scripts/ -q` → `718 passed in 49.31s`
+- `python3 -m pytest skill-dev-toolkit -q` → `228 passed in 17.77s` (231 before; the 3 graduated tests moved out)
+- `python3 -m pytest scripts/test_creator_judge_d3_alignment.py -q` → `3 passed in 0.09s`
+- description-design.md and plugin manifests untouched by the fix (the diff contains no skill-dev-toolkit/ paths), so their earlier results stand.
+
+Original run below (at f28255542).
 
 Setup: `git worktree add <scratchpad>/wt f28255542` (fresh tree, no build step; the plugin is Markdown plus a Python test suite). All checks below ran inside that tree; worktree removed afterwards.
 
