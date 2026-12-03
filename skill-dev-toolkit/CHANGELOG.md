@@ -4,7 +4,22 @@ All notable changes to the `skill-dev-toolkit` plugin are documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this plugin adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.5.3] — 2026-12-02
+
+### Added
+
+- Teach positive-target phrasing and completion criteria in the
+  skill-creator-advance writing guide: state the wanted behaviour, keep NEVER
+  items for non-obvious traps, each stating why it matters and what to do
+  instead, and name both
+  completion failure modes (stopping too early, doing unneeded work).
+- Point the writing guide to skill-refactor's leading-word substitution and to
+  `description-design.md` for description rules, without restating either.
+- State in Plan the Skill Structure that content needed by only some execution
+  paths belongs in a reference file.
+- Clarify skill-judge D3: a plain "don't X" with an obvious positive form
+  belongs in positive phrasing and scores at most the 4-7 generic-warning
+  band.
 
 ### Changed
 

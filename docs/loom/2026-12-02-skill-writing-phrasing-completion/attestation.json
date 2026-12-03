@@ -1,0 +1,121 @@
+{
+  "schema": "loom-attestation/v2",
+  "change_id": "2026-12-02-skill-writing-phrasing-completion",
+  "content_digest": "980abfc1d362050d91a148adfd47d8aa745ae8e0",
+  "executions": [
+    {
+      "kind": "package-tests",
+      "command": "python3 -m pytest scripts/ -q",
+      "artifact": "",
+      "result": "pass",
+      "command_digest": "0234896b80bd150e0554482a143ea4816b791f351f86356be14782c38bf6b02a"
+    },
+    {
+      "kind": "adversarial",
+      "command": "python3 -m pytest scripts/test_creator_judge_d3_alignment.py",
+      "artifact": "scripts/test_creator_judge_d3_alignment.py",
+      "result": "pass",
+      "command_digest": "e11d0151708c94b613a49cbe5c1c25489444c3d5b056409e67e671bcbcafb70a"
+    }
+  ],
+  "verdicts": [
+    {
+      "reviewer": "reviewer-skill-r1",
+      "vendor": "anthropic",
+      "model": "inherited",
+      "lens": "skill",
+      "verdict": "PASS_WITH_NOTES",
+      "findings": [
+        {
+          "severity": "nit",
+          "dimension": "inconsistency",
+          "anchor": "skill-dev-toolkit/skills/skill-judge/SKILL.md:181",
+          "text": "issue (non-blocking): judge still treats a missing NEVER list as a significant gap while the guide keeps one only for non-obvious traps.",
+          "fix": "Add a clause that a skill with no non-obvious traps is not penalised, within the 4,500-word cap."
+        },
+        {
+          "severity": "nit",
+          "dimension": "inconsistency",
+          "anchor": "skill-dev-toolkit/skills/skill-judge/SKILL.md:181",
+          "text": "issue (non-blocking): line 181 asks for what-to-do-instead but the Expert anti-patterns example shows only WHY.",
+          "fix": "Add a what-to-do-instead clause to one example bullet."
+        },
+        {
+          "severity": "nit",
+          "dimension": "ambiguity",
+          "anchor": "skill-dev-toolkit/skills/skill-judge/SKILL.md :: belongs in positive-target phrasing (max 4-7)",
+          "text": "nitpick: '(max 4-7)' does not name the band it caps.",
+          "fix": "Change to '(scores at most the 4-7 generic-warnings band)'."
+        },
+        {
+          "severity": "nit",
+          "dimension": "inconsistency",
+          "anchor": "docs/loom/2026-12-02-skill-writing-phrasing-completion/plan.md :: **W2-01 Graduate positive-target WHY probe into the skill-dev-toolkit suite**",
+          "text": "nitpick (non-blocking): W2-01 heading still names the skill-dev-toolkit suite; the test now lands in scripts/.",
+          "fix": "Retitle W2-01 to the scripts/ package suite."
+        }
+      ]
+    },
+    {
+      "reviewer": "reviewer-docs-r1",
+      "vendor": "anthropic",
+      "model": "inherited",
+      "lens": "docs",
+      "verdict": "PASS_WITH_NOTES",
+      "findings": [
+        {
+          "severity": "nit",
+          "dimension": "inconsistency",
+          "anchor": "skill-dev-toolkit/CHANGELOG.md :: ## [0.5.3] — 2026-12-02",
+          "text": "question (non-blocking): dismissed; planned decision in W1-02 Risk.",
+          "fix": "None needed."
+        },
+        {
+          "severity": "nit",
+          "dimension": "incorrect-fact",
+          "anchor": "docs/loom/2026-12-02-skill-writing-phrasing-completion/evidence/consistency-report.md :: Model used: unknown",
+          "text": "note (non-blocking): dismissed; skill-consistency-check step 4 mandates unknown.",
+          "fix": "None needed."
+        },
+        {
+          "severity": "nit",
+          "dimension": "inconsistency",
+          "anchor": "docs/loom/2026-12-02-skill-writing-phrasing-completion/plan.md :: **W2-01 Graduate positive-target WHY probe into the skill-dev-toolkit suite**",
+          "text": "nitpick (non-blocking): W2-01 heading still names the skill-dev-toolkit suite; the test now lands in scripts/.",
+          "fix": "Retitle W2-01 to the scripts/ package suite."
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "selection": null,
+  "intent_confirmed_sha": "8e3349feccf68202b49a6f6e06538c9665e210bd",
+  "tested_commit": "f620c83438b286fc206f3d61c9c4154201befb15",
+  "reviewed_commit": "c05aaab81b10f213d0b58ff48937c765352c8728",
+  "acceptance_status": [
+    {
+      "acceptance": 1,
+      "status": "works"
+    },
+    {
+      "acceptance": 2,
+      "status": "works"
+    },
+    {
+      "acceptance": 3,
+      "status": "works"
+    },
+    {
+      "acceptance": 4,
+      "status": "works"
+    },
+    {
+      "acceptance": 5,
+      "status": "works"
+    },
+    {
+      "acceptance": 6,
+      "status": "works"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "verdict": "pass",
+  "findings": [],
+  "indeterminate": [],
+  "review": {
+    "sources": {
+      "read-1.json": "b8adad3852f196db84ad05c2affa3855c7e15d1c9d24c62c8d32165e34a82c39",
+      "simulate-1.json": "b8adad3852f196db84ad05c2affa3855c7e15d1c9d24c62c8d32165e34a82c39"
+    },
+    "decisions": []
+  },
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "grouped": false,
+  "over_limit": false,
+  "uncovered_pairs": [],
+  "model": "unknown",
+  "reference": {
+    "model": "Claude Sonnet (200k context)",
+    "max_validated_tokens": 25000,
+    "nominal_reporting_bound_tokens": 25000
+  },
+  "model_matches_reference": false,
+  "blind_spots": [
+    "conditional contradictions (conflict only under a shared condition)",
+    "multi-step contradictions (need several inference hops or unstated background knowledge)",
+    "Advisory preview: known false positives include confirming an overbroad claim from narrower evidence. Human review of the original sources and decision reasons is required before edits or release decisions. Do not use this report as an automatic release gate."
+  ],
+  "coverage_note": "Only Markdown files other than README*.md are checked; rules in other file types are not."
+}
