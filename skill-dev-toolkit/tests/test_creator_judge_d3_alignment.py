@@ -1,6 +1,6 @@
 # concern: authoring-time guidance diverges from skill-judge D3 scoring, so an
 # author who follows the creator guide is scored down by the judge.
-"""Adversarial probe: the creator guide's NEVER-item rule must ask for the WHY.
+"""Regression test (graduated adversarial probe): the creator guide's NEVER-item rule must ask for the WHY.
 
 skill-judge D3 reserves its top band (12-15) for anti-patterns "with WHY".
 The creator guide's Positive-target phrasing section tells authors to pair
@@ -11,7 +11,7 @@ affirmatively asks for the reason alongside each kept NEVER item.
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[2]
 GUIDE = ROOT / "skill-dev-toolkit/skills/skill-creator-advance/references/skill-writing-guide.md"
 JUDGE = ROOT / "skill-dev-toolkit/skills/skill-judge/SKILL.md"
 
