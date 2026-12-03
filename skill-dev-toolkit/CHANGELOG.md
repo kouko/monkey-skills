@@ -10,14 +10,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Teach positive-target phrasing and completion criteria in the
   skill-creator-advance writing guide: state the wanted behaviour, keep NEVER
-  items for non-obvious traps paired with what to do instead, and name both
+  items for non-obvious traps, each stating why it matters and what to do
+  instead, and name both
   completion failure modes (stopping too early, doing unneeded work).
 - Point the writing guide to skill-refactor's leading-word substitution and to
   `description-design.md` for description rules, without restating either.
 - State in Plan the Skill Structure that content needed by only some execution
   paths belongs in a reference file.
 - Clarify skill-judge D3: a plain "don't X" with an obvious positive form
-  belongs in positive phrasing and earns no anti-pattern points.
+  belongs in positive phrasing and scores at most the 4-7 generic-warning
+  band.
 
 ### Changed
 

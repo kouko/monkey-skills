@@ -113,7 +113,7 @@ Description (frontmatter) rules live in `references/description-design.md`.
 
 ### Positive-target phrasing
 
-State the behaviour you want, not the one you forbid: naming the forbidden move can prime it, and "don't X" phrasing is what `skill-dev-toolkit:skill-refactor`'s ablation taxonomy flags as negative instructions after the fact. Keep a NEVER list only for traps the model would not otherwise know about, and pair each item with what to do instead. This matches skill-judge's anti-pattern dimension (D3), which rewards expert-only NEVER items, not generic prohibitions.
+State the behaviour you want, not the one you forbid: naming the forbidden move can prime it, and "don't X" phrasing is what `skill-dev-toolkit:skill-refactor`'s ablation taxonomy flags as negative instructions after the fact. Keep a NEVER list only for traps the model would not otherwise know about. Have each kept item state why it matters and what to do instead. This matches skill-judge's anti-pattern dimension (D3), which rewards expert-only NEVER items, not generic prohibitions.
 
 ### Completion criteria
 
