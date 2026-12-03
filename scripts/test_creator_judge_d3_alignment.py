@@ -11,7 +11,7 @@ affirmatively asks for the reason alongside each kept NEVER item.
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 GUIDE = ROOT / "skill-dev-toolkit/skills/skill-creator-advance/references/skill-writing-guide.md"
 JUDGE = ROOT / "skill-dev-toolkit/skills/skill-judge/SKILL.md"
 
