@@ -22,6 +22,13 @@ Wave 1 — creator guidance, then judge reconciliation with release metadata.
 - Test: A5 positive: consistency-check-no-negation-contradiction; negative: d3-scoring-table-unchanged. A6 positive: package-suite-passes; negative: description-design-byte-identical.
 - Risk: agent-decided — one D3 sentence, points unchanged; 0.5.3 patch bump also releases Unreleased W18 entries; codex manifest via scripts/sync_codex_manifests.py.
 
+Wave 2 — graduate the adversarial probe that caught the NEVER-item WHY gap.
+
+**W2-01 Graduate positive-target WHY probe into the skill-dev-toolkit suite**  after: W1-02  acceptance: 1, 5
+- Files: skill-dev-toolkit/tests/test_creator_judge_d3_alignment.py, docs/loom/2026-12-02-skill-writing-phrasing-completion/evidence/probes/test_positive_target_never_why.py
+- Test: A1 positive: guide-never-items-ask-why; negative: negated-why-rejected-selftest. A5 positive: judge-d3-top-band-with-why; boundary: affirmative-why-accepted-selftest.
+- Risk: agent-decided — move the probe unchanged except its repo-root path depth; it caught a defect, so closing-review requires graduation before finalize-review.
+
 ## Simplicity check
 - fold release-metadata task into W1-02 (reviewer nit) — taken
 
